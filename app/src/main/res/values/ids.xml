@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="buttonClean" type="id" />
+    <item name="buttonMultiply" type="id" />
+    <item name="buttonDivide" type="id" />
+    <item name="buttonSubtract" type="id" />
+    <item name="buttonAdd" type="id" />
+    <item name="gridLayout" type="id" />
+</resources>
